@@ -1,6 +1,6 @@
 ### Binary Disk Images
 
-* [v0.5.0](http://kainjow.com/downloads/Disk%20Arbitrator-0.5.dmg) - 9/9/2015 (codesigned by Kevin W.)
+* [v0.5.0](http://kainjow.com/downloads/Disk%20Arbitrator-0.5.dmg) - 2015/9/9 (codesigned by Kevin W.)
 * [v0.4.2](http://dl.dropbox.com/u/4492483/Disk-Arbitrator/Disk Arbitrator-0.4.2.dmg) - 2012/11/23
 * [v0.4.1](http://dl.dropbox.com/u/4492483/Disk-Arbitrator/Disk Arbitrator-0.4.1.dmg) - 2012/4/8
 * [v0.4.0](http://dl.dropbox.com/u/4492483/Disk-Arbitrator/Disk Arbitrator-0.4.0.dmg) - 2011/4/20
